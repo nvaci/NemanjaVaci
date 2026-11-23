@@ -14,7 +14,8 @@ Talks and presentations, newest first. Slides are linked where they can be share
 
 ## 2025
 
-- **Symposium contribution** — European Society for Cognitive Psychology (ESCOP) Conference, Sheffield, 2025.
+- **Symposium contribution** — European Society for Cognitive Psychology (ESCOP) Conference, Sheffield, September 2025.
+- **From Text to Trajectories: NLP Models for Understanding Dementia Progression** — talk, School of Psychology conference, University of Sheffield, April 2025. [slides (PDF)](/talks/2025-from-text-to-trajectories.pdf)
 
 ## 2022
 
