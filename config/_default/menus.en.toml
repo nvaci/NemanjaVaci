@@ -35,6 +35,12 @@
   url = "/projects/"
 
   [[main]]
+  name = "Advisory"
+  weight = 450
+  identifier = "advisory"
+  url = "/advisory/"
+
+  [[main]]
   name = "Supervision"
   weight = 500
   identifier = "supervision"

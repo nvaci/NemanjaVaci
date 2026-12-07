@@ -28,6 +28,8 @@ For most of the publications, I share my data and R code using [OSF](https://osf
 - **External examiner**: MSc Computational and Corpus Linguistics, University of Manchester (2025 – present); MRes Research Methods and Foundations of Neuroscience, Goldsmiths, University of London (2022 – present).
 - **Associate Editor**, *Primenjena Psihologija* (2023 – 2025).
 
-If you are uncertain how to pronounce my name, press listen button on the [google translate link](https://translate.google.co.uk/?sl=sr&tl=en&text=Nemanja&op=translate) or listen [Manchester United fans](https://youtu.be/9cK1MkdyPDA) singing my name
+I am happy to advise on study design, statistical analysis and the use of health records — see [advisory work](/advisory/).
+
+If you are uncertain how to pronounce my name, press listen button on the [google translate link](https://translate.google.co.uk/?sl=sr&tl=en&text=Nemanja&op=translate) or listen [Manchester United fans](https://youtu.be/9cK1MkydPDA) singing my name
 
 
